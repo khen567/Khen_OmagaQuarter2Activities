@@ -1,0 +1,15 @@
+.intro{
+    font-family: 'Roboto', sans-serif;
+    src: url('https://fonts.google.com/share?selection.family=Roboto:ital,wght@0,100..900;1,100..900|Story+Script')
+}
+.quote{
+    font-family: 'Gill Sans', sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    text-decoration: underline;
+}
+.note{
+    font-size: larger;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

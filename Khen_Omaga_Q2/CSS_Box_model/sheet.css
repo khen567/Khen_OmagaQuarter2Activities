@@ -1,0 +1,15 @@
+div.card{
+     text-align: center;
+     padding: 5px;
+     margin: 50px;
+     border: 6px solid red;
+     border-style: dotted double dashed ;
+     border-radius: 100px;
+     background-color: indianred;
+     font-family: monospace;
+     font-size: larger;
+     
+    
+}
+
+

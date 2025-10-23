@@ -1,0 +1,67 @@
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto ;
+    background-color: dodgerblue;
+    padding: 10px;
+    border-radius: 10px;
+    margin: AUTO;
+    width: 500px;
+    justify-content: center;
+}
+.container > div {
+      background-color: #f1f1f1;
+        border: 2px solid black;
+        padding: 25px;
+        font-size: 35px;
+        text-align: center;
+        font-weight: bold;
+        margin: 2px;
+        height: 20px;
+        border-radius: 20px;
+        
+}
+
+.BINGO{
+    grid-column: 1 / span 5;
+    text-align: center;
+}
+.container > div.B {
+    background-color: greenyellow;
+}
+.container > div.I {
+    background-color:  palevioletred;
+}
+.container > div.N {
+    background-color: aqua;
+}
+.container > div.G {
+    background-color: green;
+}
+.container > div.O {
+    background-color: blue;
+}
+.container > div.grid-item1:hover {
+    background-color: brown;
+    color: white;
+    transform: scale(1.3);
+}
+.container > div.grid-item2:hover {
+      background-color: brown;
+      color: white;
+      transform: scale(1.3);
+}
+.container > div.grid-item3:hover {
+      background-color: brown;
+      color: white;
+      transform: scale(1.3);
+}
+.container > div.grid-item4:hover {
+    background-color: brown;
+    color: white;
+    transform: scale(1.3);
+}
+.container > div.grid-item5:hover {
+    background-color: brown;
+    color: white;
+    transform: scale(1.3);
+}
